@@ -1,0 +1,1 @@
+(function(){System.register([],function(e,t){"use strict";return{setters:[],execute:function(){e(`t`,{success:`1`,decline:`2`})}}})})();

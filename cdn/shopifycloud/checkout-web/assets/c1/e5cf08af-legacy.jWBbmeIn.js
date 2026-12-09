@@ -1,0 +1,1 @@
+(function(){System.register([],function(e,t){"use strict";function n(e){let t=document.getElementById(e);t&&t.dispatchEvent(new Event(`submit`,{bubbles:!0,cancelable:!0}))}return e(`t`,n),{setters:[],execute:function(){}}})})();

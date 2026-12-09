@@ -1,0 +1,1 @@
+(function(){System.register([],function(e,t){"use strict";return{setters:[],execute:function(){e(`t`,e=>e===``?``:`${e.charAt(0).toLocaleUpperCase()+e.substring(1)}`)}}})})();

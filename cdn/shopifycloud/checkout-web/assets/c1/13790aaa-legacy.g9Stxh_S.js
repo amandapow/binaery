@@ -1,0 +1,1 @@
+(function(){System.register([],function(e,t){"use strict";function n(e){let t=e.session.paymentMethodOption.value;return t==null?`SHOP_PAY`:t.name}return e(`t`,n),{setters:[],execute:function(){}}})})();

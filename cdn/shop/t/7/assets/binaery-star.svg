@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- The Binaery star: a four-point sparkle in the gold of the Shopify Gold Partner badge.
+       Its glow is added where it is used (see "The gold star" in snippets/agency-styles.liquid). -->
+  <defs>
+    <linearGradient id="g" x1="0.3" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#fff1b8"/>
+      <stop offset="0.3" stop-color="#ffd772"/>
+      <stop offset="0.58" stop-color="#f3ba52"/>
+      <stop offset="0.82" stop-color="#d9983a"/>
+      <stop offset="1" stop-color="#a06c28"/>
+    </linearGradient>
+    <radialGradient id="c" cx="0.44" cy="0.4" r="0.26">
+      <stop offset="0" stop-color="#fffbe6" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#fffdf0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="s" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.5" stop-color="#7a5324" stop-opacity="0"/>
+      <stop offset="1" stop-color="#7a5324" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+  <path id="p" d="M50 0Q57.1 42.3 96 50Q57.1 57.7 50 100Q42.9 57.7 4 50Q42.9 42.3 50 0Z" fill="url(#g)"/>
+  <path d="M50 0Q57.1 42.3 96 50Q57.1 57.7 50 100Q42.9 57.7 4 50Q42.9 42.3 50 0Z" fill="url(#s)"/>
+  <path d="M50 0Q57.1 42.3 96 50Q57.1 57.7 50 100Q42.9 57.7 4 50Q42.9 42.3 50 0Z" fill="url(#c)"/>
+</svg>

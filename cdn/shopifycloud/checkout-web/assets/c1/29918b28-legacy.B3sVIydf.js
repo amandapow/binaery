@@ -1,0 +1,1 @@
+(function(){System.register([],function(e,t){"use strict";function n(e,t,n){let r=[e.split(/(?=[A-Z])/).join(`-`)];return n?r.push(n):r.push(t?t.replace(`_`,`-`):``),r.filter(e=>!!e).join(`-`).toLocaleLowerCase()}return e(`t`,n),{setters:[],execute:function(){}}})})();

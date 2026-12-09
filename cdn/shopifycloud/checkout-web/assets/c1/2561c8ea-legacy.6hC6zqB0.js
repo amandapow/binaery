@@ -1,0 +1,2 @@
+(function(){System.register([`./app-legacy.V5bWjbX7.js`,`./630ba094-legacy.Nxm7a53J.js`],function(e,t){"use strict";var n,r,i;function a(){return n(`span`,{"aria-hidden":`true`,className:i.Middot,children:`·`})}return e(`t`,a),{setters:[function(e){},function(e){n=e.yt}],execute:function(){r=document.createElement(`style`),r.textContent=`.yh3r740{margin-left:var(--x-spacing-small-400);margin-right:var(--x-spacing-small-400)}
+/*$vite$:1*/`,document.head.appendChild(r),i={Middot:`yh3r740`}}}})})();

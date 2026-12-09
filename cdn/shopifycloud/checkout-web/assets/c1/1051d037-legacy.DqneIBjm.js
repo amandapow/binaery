@@ -1,0 +1,1 @@
+(function(){System.register([],function(e,t){"use strict";function n(e,t){e.postMessageToConsumer(t)}return e(`t`,n),{setters:[],execute:function(){}}})})();

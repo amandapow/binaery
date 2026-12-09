@@ -1,0 +1,1 @@
+(function(){System.register([`./6ec9a0fa-legacy.B1Kucryb.js`,`./630ba094-legacy.Nxm7a53J.js`],function(e,t){"use strict";var n,r,i;function a(){let{i18n:e}=r();return i(n,{tone:`info`,children:e.translate(`address_management.draft_order_delivery_address_reminder`)})}return e(`t`,a),{setters:[function(e){n=e._g,r=e.sA},function(e){i=e.yt}],execute:function(){}}})})();

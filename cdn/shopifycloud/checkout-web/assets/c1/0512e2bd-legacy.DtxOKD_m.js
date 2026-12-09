@@ -1,0 +1,1 @@
+(function(){System.register([],function(e,t){"use strict";var n,r;return{setters:[],execute:function(){n=e=>e.__typename===`ShopCashCheckoutCashbackIncentive`,e(`r`,e=>n(e)&&e.expectedAmount.amount>0),e(`t`,r=e=>e.__typename===`ShopCashCheckoutFlatAmountCashbackIncentive`),e(`n`,e=>r(e)&&e.minimumOrderValueSatisfied)}}})})();
