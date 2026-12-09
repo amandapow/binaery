@@ -1,0 +1,1 @@
+import{_g as e,sA as t}from"./6ec9a0fa.DC-Ted16.js";import{yt as n}from"./630ba094.D83Oopou.js";function r(){let{i18n:r}=t();return n(e,{tone:`info`,children:r.translate(`address_management.draft_order_delivery_address_reminder`)})}export{r as t};

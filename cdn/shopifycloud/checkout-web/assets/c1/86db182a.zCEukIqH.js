@@ -1,0 +1,1 @@
+import{Ft as e}from"./630ba094.D83Oopou.js";import{Ql as t,sA as n}from"./6ec9a0fa.DC-Ted16.js";function r(){let{checkout:{negotiator:t}}=n(),{paymentLines:r}=t.parts;return i(e(()=>r.value.map(e=>e.method)))}function i(r){let i=n();return e(()=>t({...i,paymentMethods:r}))}export{i as n,r as t};

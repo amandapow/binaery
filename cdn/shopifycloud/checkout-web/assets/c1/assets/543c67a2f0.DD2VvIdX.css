@@ -1,0 +1,1 @@
+[data-hide-on-empty]:not(:has(>*>:not(:empty))){display:none}[data-hide-on-empty]:not(:has(>*>:not(:empty)))+.gfFXW{display:none}

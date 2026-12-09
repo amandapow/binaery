@@ -1,0 +1,1 @@
+import{ln as e}from"./630ba094.D83Oopou.js";import{$k as t}from"./6ec9a0fa.DC-Ted16.js";function n(n){let r=t(),i=r==null?`h1`:`h${r}`;return e(i,n)}export{n as t};

@@ -1,0 +1,1 @@
+import"./app.BU7yt9dw.js";import{yt as e}from"./630ba094.D83Oopou.js";function t(){return e(`span`,{"aria-hidden":`true`,className:`yh3r740`,children:`·`})}export{t};

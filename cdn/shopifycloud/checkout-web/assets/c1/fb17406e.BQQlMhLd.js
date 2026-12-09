@@ -1,0 +1,1 @@
+import{Gt as e}from"./630ba094.D83Oopou.js";function t(t,n,r){e(()=>{if(t&&r)return t.recordPresentation({component:n,displayLabel:r})},[n,r,t])}export{t};

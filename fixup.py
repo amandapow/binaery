@@ -69,7 +69,10 @@ def scan_text(text, base_url, depth=0):
         if u.startswith(("href=", "src=")):
             u = u.split("=", 1)[1].strip("'\"")
         if u.startswith("/"):
-            u = urljoin(base_url, u)
+            try:
+                u = urljoin(base_url, u)
+            except ValueError:
+                continue
         up = urlparse(urljoin(base_url, u) if not u.startswith("//") else "https:" + u)
         ext = os.path.splitext(up.path)[1].lower()
         if ext not in ASSET_EXT:

@@ -1,0 +1,1 @@
+import{Kt as e,Yt as t}from"./630ba094.D83Oopou.js";function n(){let n=t(!0);return e(()=>()=>{n.current=!1},[]),n}export{n as t};

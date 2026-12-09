@@ -1,0 +1,1 @@
+function e(e,t,n){let r=[e.split(/(?=[A-Z])/).join(`-`)];return n?r.push(n):r.push(t?t.replace(`_`,`-`):``),r.filter(e=>!!e).join(`-`).toLocaleLowerCase()}export{e as t};

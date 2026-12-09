@@ -1,0 +1,1 @@
+import{t as e}from"./061e3c3e.BNI49ALI.js";function t(t,n){try{return{event:t,context:e(n),__brand:`PreparedEventRefineryPayload`}}catch(e){return{__brand:`PreparedEventRefineryPayload`,error:e}}}export{t};
